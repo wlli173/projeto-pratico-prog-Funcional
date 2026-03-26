@@ -63,3 +63,6 @@ Com programação funcional o codigo será mais reaproveitavél através da comp
 * Clareza
 Na programação funcional a implementação será mais declarativa por exemplo: "vendas.filter(...)..." A inteção da função será clara para o leitor;
 
+## Conclusão
+
+O arquivo contém funções para a filtragem dos dados de vendas, utilizando do paradigma da programação funcional, foram implmentados filtros de categoria, vendas por vendedor, total de vendas e etc. Também contém 2 exemplos de pipelines utilizando 3 estágios com as funções basicas, que simulam consultas básicas sobre as vendas. Estes pipelines poderiam ser utilizados por exemplo no cálculo da comissão dos funcionarios e assim por diante. Para a implmentação foi necessário a pesquisa e estudo das formas de implementação dos pipelines em JavaScript, por exemplo, como implmentar um pipeline com passando mais de um parâmetro e como indicar quais estagios utilizam estes parâmetros.
